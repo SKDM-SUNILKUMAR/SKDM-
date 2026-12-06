@@ -1,0 +1,93 @@
+# Copyright (c) 1993-2009 Microsoft Corp.
+#
+# This is a sample HOSTS file used by Microsoft TCP/IP for Windows.
+#
+# This file contains the mappings of IP addresses to host names. Each
+# entry should be kept on an individual line. The IP address should
+# be placed in the first column followed by the corresponding host name.
+# The IP address and the host name should be separated by at least one
+# space.
+#
+# Additionally, comments (such as these) may be inserted on individual
+# lines or following the machine name denoted by a '#' symbol.
+#<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunil Kumar Website</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+padding:0;
+background:#f4f4f4;
+}
+header{
+background:#003366;
+color:white;
+padding:20px;
+text-align:center;
+}
+nav{
+background:#0055aa;
+padding:10px;
+text-align:center;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+}
+section{
+padding:30px;
+}
+footer{
+background:#003366;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Welcome to My Website</h1>
+<p>Professional Information Portal</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+<h2>About Us</h2>
+<p>यह एक डेमो वेबसाइट है।</p>
+</section>
+
+<footer>
+© 2026 All Rights Reserved
+</footer>
+
+</body>
+</html>
+# For example:
+#
+#      102.54.94.97     rhino.acme.com          # source server
+#       38.25.63.10     x.acme.com              # x client host
+
+# localhost name resolution is handled within DNS itself.
+#	127.0.0.1       localhost
+#	::1             localhost
+
+127.0.0.1 youtube.com
+127.0.0.1 www.youtube.com
+127.0.0.1 facebook.com
+127.0.0.1 www.facebook.com
+127.0.0.1 updes.up.nic.in
+127.0.0.1 www.updes.up.nic.in
+
